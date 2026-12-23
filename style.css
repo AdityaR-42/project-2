@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #caf0f8;
+    text-align: center;
+}
+
+.container {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border: none;
+    border-radius: 1rem;
+    font-size: 8vmin;
+    color: #00b4d8;
+    background-color: white;
+}
+
+.reset {
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color:black;
+    color: #0077b6;
+    border-radius: 1rem;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    border: none;
+    outline: none;
+}
+
+.win {
+    position: absolute;
+    height: 100vh;
+    width: 100vw;
+    text-align: center;
+    visibility: hidden; 
+    padding-top: 28vh;
+    background-color: rgb(81, 81, 81, 0.75);
+}
+
+.winner {
+    font-size: 8rem;
+    color: #ffb703;
+}
+
+.winmsg{
+    font-size: 2rem;
+    padding-bottom: .8rem;
+    color: #fb8500;
+}
+
+.newgame {
+    padding: 1rem;
+    font-size: 1.25rem;
+    border-radius: 1rem;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    border: none;
+    outline: none;
+}
+
+.yes {
+    margin: 1rem;
+    padding: 0.3rem;
+    font-size: 1.1rem;
+    border-radius: 0.3rem;
+    border: none;
+    outline: none;
+    visibility: hidden;
+}
+
+.no{
+    margin: 1rem;
+    padding: 0.3rem;
+    font-size: 1.1rem;
+    border-radius: 0.3rem;
+    border: none;
+    outline: none; 
+    visibility: hidden;
+}
+
